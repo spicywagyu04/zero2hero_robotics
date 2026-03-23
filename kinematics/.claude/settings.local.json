@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Read(//Users/kevinshao/Desktop/learning/robotics/**)",
-      "Bash(pytest kinematics/test_kinematics.py -v)"
-    ]
-  }
-}
